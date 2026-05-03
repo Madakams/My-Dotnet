@@ -1,0 +1,14 @@
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\bin\Debug\net8.0\Udemy_ConsoleApp.exe
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\bin\Debug\net8.0\Udemy_ConsoleApp.deps.json
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\bin\Debug\net8.0\Udemy_ConsoleApp.runtimeconfig.json
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\bin\Debug\net8.0\Udemy_ConsoleApp.dll
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\bin\Debug\net8.0\Udemy_ConsoleApp.pdb
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.AssemblyInfo.cs
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.dll
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\refint\Udemy_ConsoleApp.dll
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.pdb
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\Udemy_ConsoleApp.genruntimeconfig.cache
+C:\Users\Sailaja Madaka\source\repos\Udemy_ConsoleApp\Udemy_ConsoleApp\obj\Debug\net8.0\ref\Udemy_ConsoleApp.dll
